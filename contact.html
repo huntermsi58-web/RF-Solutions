@@ -2,11 +2,22 @@
 <html lang="en">
 <head>
 <!-- Google tag -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=G-95ZX1NWKK9"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  (function(){
+    const tagUrl='https://www.googletagmanager.com/gtm.js?id=G-95ZX1NWKK9';
+    const tag=document.createElement('script');
+    tag.async=true;
+    if(window.trustedTypes){
+      const policy=trustedTypes.createPolicy('rf-google-tag',{
+        createScriptURL:function(url){if(url!==tagUrl)throw new TypeError('Unexpected tag URL');return url;}
+      });
+      tag.src=policy.createScriptURL(tagUrl);
+    }else{tag.src=tagUrl;}
+    document.head.appendChild(tag);
+  })();
 </script>
 
     <meta charset="UTF-8">
