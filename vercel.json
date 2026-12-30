@@ -1,0 +1,142 @@
+{
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/about",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; script-src 'sha256-jYHg7tXSuuVUqjy+JeRT8vyG97+Spkw5IFHdQEBbmrw=' 'sha256-CwbKHhMAdS8MAMSEeurq+2QwBf9PrpZF3Tksm6kPwdg=' 'sha256-xA0kRaK2hjZhKpnpViEPFekW6hJRQvRqMOj1Laba3uo=' 'sha256-mufaFB+I9vcIQrsQqnB5oLpSL50rS9vMZbKkU7TIzaM=' 'sha256-DpaZrGuIuvZjIe0khWJhQYxkkkLX5xU7c4SxlXQMVHM=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; frame-src https://maps.google.com https://www.google.com https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; form-action 'self'; require-trusted-types-for 'script'; trusted-types goog#html;"
+        }
+      ]
+    },
+    {
+      "source": "/about.html",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; script-src 'sha256-jYHg7tXSuuVUqjy+JeRT8vyG97+Spkw5IFHdQEBbmrw=' 'sha256-CwbKHhMAdS8MAMSEeurq+2QwBf9PrpZF3Tksm6kPwdg=' 'sha256-xA0kRaK2hjZhKpnpViEPFekW6hJRQvRqMOj1Laba3uo=' 'sha256-mufaFB+I9vcIQrsQqnB5oLpSL50rS9vMZbKkU7TIzaM=' 'sha256-DpaZrGuIuvZjIe0khWJhQYxkkkLX5xU7c4SxlXQMVHM=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; frame-src https://maps.google.com https://www.google.com https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; form-action 'self'; require-trusted-types-for 'script'; trusted-types goog#html;"
+        }
+      ]
+    },
+    {
+      "source": "/careers",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; script-src 'sha256-jYHg7tXSuuVUqjy+JeRT8vyG97+Spkw5IFHdQEBbmrw=' 'sha256-CwbKHhMAdS8MAMSEeurq+2QwBf9PrpZF3Tksm6kPwdg=' 'sha256-iGs3VgJmq/ljyffh6lPgRXAYZGTWoL7vnndK8TKW3BA=' 'sha256-mufaFB+I9vcIQrsQqnB5oLpSL50rS9vMZbKkU7TIzaM=' 'sha256-DpaZrGuIuvZjIe0khWJhQYxkkkLX5xU7c4SxlXQMVHM=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; frame-src https://maps.google.com https://www.google.com https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; form-action 'self'; require-trusted-types-for 'script'; trusted-types goog#html;"
+        }
+      ]
+    },
+    {
+      "source": "/careers.html",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; script-src 'sha256-jYHg7tXSuuVUqjy+JeRT8vyG97+Spkw5IFHdQEBbmrw=' 'sha256-CwbKHhMAdS8MAMSEeurq+2QwBf9PrpZF3Tksm6kPwdg=' 'sha256-iGs3VgJmq/ljyffh6lPgRXAYZGTWoL7vnndK8TKW3BA=' 'sha256-mufaFB+I9vcIQrsQqnB5oLpSL50rS9vMZbKkU7TIzaM=' 'sha256-DpaZrGuIuvZjIe0khWJhQYxkkkLX5xU7c4SxlXQMVHM=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; frame-src https://maps.google.com https://www.google.com https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; form-action 'self'; require-trusted-types-for 'script'; trusted-types goog#html;"
+        }
+      ]
+    },
+    {
+      "source": "/contact",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; script-src 'sha256-jYHg7tXSuuVUqjy+JeRT8vyG97+Spkw5IFHdQEBbmrw=' 'sha256-CwbKHhMAdS8MAMSEeurq+2QwBf9PrpZF3Tksm6kPwdg=' 'sha256-Qu4HsNeWw9btqPNIFYy/Vxq37TKEaPRdBqnM50Xna9c=' 'sha256-ImgBy/JihB8tvjznGwgF/iQv/PGFKTEHyJuSVhz7HS8=' 'sha256-Lnxty63ZcwWUqabxf1sgCUlY8LbpysMvCohjUrYPPHU=' https://www.googletagmanager.com https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; frame-src https://maps.google.com https://www.google.com https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com https://api.emailjs.com; form-action 'self';"
+        }
+      ]
+    },
+    {
+      "source": "/contact.html",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; script-src 'sha256-jYHg7tXSuuVUqjy+JeRT8vyG97+Spkw5IFHdQEBbmrw=' 'sha256-CwbKHhMAdS8MAMSEeurq+2QwBf9PrpZF3Tksm6kPwdg=' 'sha256-Qu4HsNeWw9btqPNIFYy/Vxq37TKEaPRdBqnM50Xna9c=' 'sha256-ImgBy/JihB8tvjznGwgF/iQv/PGFKTEHyJuSVhz7HS8=' 'sha256-Lnxty63ZcwWUqabxf1sgCUlY8LbpysMvCohjUrYPPHU=' https://www.googletagmanager.com https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; frame-src https://maps.google.com https://www.google.com https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com https://api.emailjs.com; form-action 'self';"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; script-src 'sha256-jYHg7tXSuuVUqjy+JeRT8vyG97+Spkw5IFHdQEBbmrw=' 'sha256-CwbKHhMAdS8MAMSEeurq+2QwBf9PrpZF3Tksm6kPwdg=' 'sha256-SfwqPFfJEyQBFhR7armf15VJliNEdqHAJ64OCJmtQok=' 'sha256-oIAvP973j+4Ko3mjeV2UfBBPxdhcf59ATTbNEqeNJpA=' 'sha256-DpaZrGuIuvZjIe0khWJhQYxkkkLX5xU7c4SxlXQMVHM=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; frame-src https://maps.google.com https://www.google.com https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; form-action 'self'; require-trusted-types-for 'script'; trusted-types goog#html;"
+        }
+      ]
+    },
+    {
+      "source": "/index.html",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; script-src 'sha256-jYHg7tXSuuVUqjy+JeRT8vyG97+Spkw5IFHdQEBbmrw=' 'sha256-CwbKHhMAdS8MAMSEeurq+2QwBf9PrpZF3Tksm6kPwdg=' 'sha256-SfwqPFfJEyQBFhR7armf15VJliNEdqHAJ64OCJmtQok=' 'sha256-oIAvP973j+4Ko3mjeV2UfBBPxdhcf59ATTbNEqeNJpA=' 'sha256-DpaZrGuIuvZjIe0khWJhQYxkkkLX5xU7c4SxlXQMVHM=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; frame-src https://maps.google.com https://www.google.com https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; form-action 'self'; require-trusted-types-for 'script'; trusted-types goog#html;"
+        }
+      ]
+    },
+    {
+      "source": "/index",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; script-src 'sha256-jYHg7tXSuuVUqjy+JeRT8vyG97+Spkw5IFHdQEBbmrw=' 'sha256-CwbKHhMAdS8MAMSEeurq+2QwBf9PrpZF3Tksm6kPwdg=' 'sha256-SfwqPFfJEyQBFhR7armf15VJliNEdqHAJ64OCJmtQok=' 'sha256-oIAvP973j+4Ko3mjeV2UfBBPxdhcf59ATTbNEqeNJpA=' 'sha256-DpaZrGuIuvZjIe0khWJhQYxkkkLX5xU7c4SxlXQMVHM=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; frame-src https://maps.google.com https://www.google.com https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; form-action 'self'; require-trusted-types-for 'script'; trusted-types goog#html;"
+        }
+      ]
+    },
+    {
+      "source": "/products",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; script-src 'sha256-jYHg7tXSuuVUqjy+JeRT8vyG97+Spkw5IFHdQEBbmrw=' 'sha256-CwbKHhMAdS8MAMSEeurq+2QwBf9PrpZF3Tksm6kPwdg=' 'sha256-3EJefNEDee74n+PDE1N9emvWx9w+O1/jfaWpxafOkCc=' 'sha256-fIpqW7H2FMCsqsxoV1FGtwttlv+lq78DpyEEXAeQFis=' 'sha256-mufaFB+I9vcIQrsQqnB5oLpSL50rS9vMZbKkU7TIzaM=' 'sha256-DqAnb80+rueqOxDfaH05xnnhYzP3AyTfxor9LpNqOow=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; frame-src https://maps.google.com https://www.google.com https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; form-action 'self'; require-trusted-types-for 'script'; trusted-types goog#html;"
+        }
+      ]
+    },
+    {
+      "source": "/products.html",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; script-src 'sha256-jYHg7tXSuuVUqjy+JeRT8vyG97+Spkw5IFHdQEBbmrw=' 'sha256-CwbKHhMAdS8MAMSEeurq+2QwBf9PrpZF3Tksm6kPwdg=' 'sha256-3EJefNEDee74n+PDE1N9emvWx9w+O1/jfaWpxafOkCc=' 'sha256-fIpqW7H2FMCsqsxoV1FGtwttlv+lq78DpyEEXAeQFis=' 'sha256-mufaFB+I9vcIQrsQqnB5oLpSL50rS9vMZbKkU7TIzaM=' 'sha256-DqAnb80+rueqOxDfaH05xnnhYzP3AyTfxor9LpNqOow=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; frame-src https://maps.google.com https://www.google.com https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; form-action 'self'; require-trusted-types-for 'script'; trusted-types goog#html;"
+        }
+      ]
+    },
+    {
+      "source": "/services",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; script-src 'sha256-jYHg7tXSuuVUqjy+JeRT8vyG97+Spkw5IFHdQEBbmrw=' 'sha256-CwbKHhMAdS8MAMSEeurq+2QwBf9PrpZF3Tksm6kPwdg=' 'sha256-3EJefNEDee74n+PDE1N9emvWx9w+O1/jfaWpxafOkCc=' 'sha256-W8P74xoR+tHfA2JI782w30DL/5iCv/KV6NhIHM43f/E=' 'sha256-mufaFB+I9vcIQrsQqnB5oLpSL50rS9vMZbKkU7TIzaM=' 'sha256-DqAnb80+rueqOxDfaH05xnnhYzP3AyTfxor9LpNqOow=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; frame-src https://maps.google.com https://www.google.com https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; form-action 'self'; require-trusted-types-for 'script'; trusted-types goog#html;"
+        }
+      ]
+    },
+    {
+      "source": "/services.html",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; script-src 'sha256-jYHg7tXSuuVUqjy+JeRT8vyG97+Spkw5IFHdQEBbmrw=' 'sha256-CwbKHhMAdS8MAMSEeurq+2QwBf9PrpZF3Tksm6kPwdg=' 'sha256-3EJefNEDee74n+PDE1N9emvWx9w+O1/jfaWpxafOkCc=' 'sha256-W8P74xoR+tHfA2JI782w30DL/5iCv/KV6NhIHM43f/E=' 'sha256-mufaFB+I9vcIQrsQqnB5oLpSL50rS9vMZbKkU7TIzaM=' 'sha256-DqAnb80+rueqOxDfaH05xnnhYzP3AyTfxor9LpNqOow=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; frame-src https://maps.google.com https://www.google.com https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; form-action 'self'; require-trusted-types-for 'script'; trusted-types goog#html;"
+        }
+      ]
+    }
+  ]
+}
